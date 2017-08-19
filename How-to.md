@@ -4,9 +4,9 @@ Clone the project including submodules
 `git clone --recursive https://github.com/thennequin/ImWindow.git`
 
 # Build ImWindow with DirectX 11 backend
+> Only for Windows.
 
 ## Generate solution
-Only for Windows
 For generate the *Visual Studio 2017* solution of *ImWindow* with DirectX 11 sample, run the batch file:
 
 `scripts/build 2017.bat`

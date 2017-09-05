@@ -5,6 +5,8 @@ Clone the project including submodules
 
 # Build ImWindow with DirectX 11 backend
 > Only for Windows.
+> Windows SDK and DirectX are necessary for build ImWindow with the DX11 backend
+> [DirectX End-User Runtime](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35)
 
 ## Generate solution
 For generate the *Visual Studio 2017* solution of *ImWindow* with DirectX 11 sample, run the batch file:
@@ -18,7 +20,12 @@ Open the generated solution
 
 And run a build.
 
-***
+# Build ImWindow with GLFW backend
 
-Windows SDK and DirectX are necessary for build ImWindow with the DX11 backend
-[DirectX End-User Runtime](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=35)
+## Under Windows
+
+For download and extract GLFW binaries, run the batch file:
+
+`scripts/download and extract glfw.bat`
+
+Generate and build solution like DX11 backend.

@@ -11,7 +11,7 @@ Clone the project including submodules
 ## Generate solution
 For generate the *Visual Studio 2017* solution of *ImWindow* with DirectX 11 sample, run the batch file:
 
-`scripts/build 2017.bat`
+`scripts/build 2017 dx11.bat`
 
 ## Build solution
 Open the generated solution
@@ -29,3 +29,4 @@ For download and extract GLFW binaries, run the batch file:
 `scripts/download and extract glfw.bat`
 
 Generate and build solution like DX11 backend.
+`scripts/build 2017 glfw.bat`

@@ -29,4 +29,5 @@ For download and extract GLFW binaries, run the batch file:
 `scripts/download and extract glfw.bat`
 
 Generate and build solution like DX11 backend.
+
 `scripts/build 2017 glfw.bat`
